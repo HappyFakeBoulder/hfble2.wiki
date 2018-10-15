@@ -1,4 +1,4 @@
-# `LoginConsoleInteractivity` (subclass of `object`)
+# `LoginConsoleInteractivity` (subclass of `LoginEngine`)
 
 ## Notes:
 The objects have an attribute `account` which is intended to store either a `NoneType`, meaning that they are not logged in, or a `str` representing the name of the account that they are logged into. In all of the UI functions, after the user finishes, it calls into `UIMain`. It also has an attribute `UNrestrict`, which determines what shall be passed as `UNprohibited` when calling the inherited `Register`. 
